@@ -1,0 +1,17 @@
+{
+  "name": "Factos del Día",
+  "short_name": "Factos",
+  "description": "Una frase nueva que suelta factos cada día.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b0a",
+  "theme_color": "#090b0a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

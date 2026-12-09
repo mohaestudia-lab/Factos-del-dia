@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="description" content="Una frase nueva que suelta factos cada día.">
+  <title>FACTOS DEL DÍA</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brand"><span class="brand-mark">F</span><span>FACTOS<span class="muted">/</span>DEL DÍA</span></div>
+      <span class="live"><i></i> ACTUALIZACIÓN DIARIA</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">TU DOSIS DE REALIDAD</p>
+      <h1>Hay cosas que<br><em>no se dicen.</em><br>Se sueltan.</h1>
+      <p class="intro">Una frase al día. Sin filtros. Sin dar explicaciones.</p>
+    </section>
+
+    <section class="quote-card" aria-live="polite">
+      <div class="card-top"><span>FACTO DEL DÍA</span><span id="date-label"></span></div>
+      <div class="quote-symbol">“</div>
+      <blockquote id="quote">Cargando tu facto...</blockquote>
+      <div class="card-bottom">
+        <span class="tag" id="category">REALIDAD</span>
+        <span class="day-count" id="day-count"></span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button id="copy-btn" class="button secondary" type="button">▢ &nbsp; COPIAR</button>
+      <button id="share-btn" class="button primary" type="button">↗ &nbsp; COMPARTIR</button>
+    </div>
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+
+    <section class="extra">
+      <span class="extra-line"></span>
+      <p>VUELVE MAÑANA.<br><strong>HABRÁ OTRO FACTO.</strong></p>
+      <span class="extra-line"></span>
+    </section>
+
+    <footer><span>FACTOS DEL DÍA ©</span><span>UNA VERDAD CADA 24H</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
